@@ -45,7 +45,7 @@ Es genera amb [Zensical](https://zensical.org/) i es publica a GitHub Pages amb 
 | --- | --- | --- |
 | restic | 0.20.0 | `exemples/installa-restic.sh`: versió i empremta, **a mà** |
 | rest-server | 0.15.0 | `exemples/servidor/installa.sh`: versió i empremta, **a mà** |
-| Zensical | 0.1.5 (beta, MIT) | Dependabot |
+| Zensical | 0.1.8 (beta, MIT) | Dependabot |
 
 - `exemples.yml`: tota la prova, quan canvien els guions i l'1 de cada mes. `auditoria.yml`: `pip-audit`, ShellCheck, PSScriptAnalyzer i enllaços. Dependabot, cada dilluns.
 
