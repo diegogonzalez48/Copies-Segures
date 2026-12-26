@@ -18,6 +18,13 @@
 - [Recuperar fitxers esborrats a Google Workspace](https://support.google.com/a/answer/6052340) i [termini dels comptes esborrats](https://workspace.google.com/learn-more/security/security-whitepaper/data-recovery/)
 - [Microsoft 365 Backup](https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview)
 
+## Teoria
+
+- [S3 Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html): modes de governança i de compliment
+- [Sophos, *The State of Ransomware 2026*](https://sophos.si/wp-content/uploads/2026/11/sophos-state-ransomware-report-2026-2.pdf): enquesta d'un fabricant, com a orientació
+- [NIST SP 800-88, esborrament de suports](https://csrc.nist.gov/pubs/sp/800/88/r2/final)
+- [LOPDGDD](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673), article 32 (bloqueig), i [Comitè Europeu de Protecció de Dades](https://www.edpb.europa.eu/)
+
 ## Normes i guies
 
 - [ENS, Reial decret 311/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191), mesura mp.info.6

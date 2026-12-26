@@ -36,6 +36,14 @@ theme:
         name: Mode clar
 nav:
   - Inici: index.md
+  - Teoria:
+      - "Com llegir-la": teoria/index.md
+      - "T1 · Què és una còpia de seguretat": teoria/t1-que-es.md
+      - "T2 · Quant pots perdre": teoria/t2-quant.md
+      - "T3 · On es guarden": teoria/t3-on.md
+      - "T4 · Qui vol les teves còpies": teoria/t4-atac.md
+      - "T5 · Tornar a començar": teoria/t5-tornar.md
+      - "T6 · Persones, núvol i llei": teoria/t6-persones.md
   - "1 · Pensar-ho":
       - "L0 · Què és una còpia": l00-que-es.md
       - "L1 · El pla": l01-pla.md

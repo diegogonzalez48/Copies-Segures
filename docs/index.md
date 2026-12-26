@@ -18,6 +18,10 @@ la neteja de cada nit:
 
 Les hauria esborrat **el servidor mateix**, fent la seva feina. Ho veuràs al [lab 2](labs/lab2-intrus.md).
 
+## Primer, entendre-ho
+
+Si no ets d'informàtica, o vols les idees abans que les ordres, comença per la [**Teoria**](teoria/index.md): sis pàgines que es llegeixen soles, amb exemples de cada dia i el detall tècnic en desplegables. Unes 3 hores.
+
 ## Ruta d'aprenentatge
 
 | Bloc | Lliçó | Aprendràs a… | Temps |
@@ -37,14 +41,14 @@ Les hauria esborrat **el servidor mateix**, fent la seva feina. Ho veuràs al [l
 | | [Lab 3 · Les còpies heretades](labs/lab3-heretat.md) | Trobar deu errors en un sistema que «funciona» | 90 min |
 | | [Lab 4 · Dilluns a les 8](labs/lab4-simulacre.md) | Recuperar l'empresa contra rellotge, amb informe | 3 h |
 
-Unes **18 hores**. Curs curt, de 6 hores: L0, L1, L2, L3 i lab 1.
+Unes **18 hores**, a banda de la teoria. Curs curt, de 6 hores: L0, L1, L2, L3 i lab 1.
 
 ## Què necessites
 
 | Màquina | Sistema | Memòria | Adreça | Fa de |
 | --- | --- | --- | --- | --- |
 | `srv01` | Ubuntu Server 26.04 | 2 GB | 10.10.10.11 | El servidor de l'empresa |
-| `copies01` | Ubuntu Server 26.04 | 1 GB | 10.10.10.50 | On es guarden les còpies |
+| `copies01` | Ubuntu Server 26.04 | 1 GB | 10.10.10.60 | On es guarden les còpies |
 
 **Amb una sola màquina també es pot fer tot el curs**: és com s'executen les proves automàtiques. Instal·la-hi el servidor i el client, i apunta `127.0.0.1 copies01.empresa.lab` a `/etc/hosts`. Serveix per aprendre; a
 l'empresa, mai.

@@ -2,16 +2,16 @@
 
 | Mòdul | Què se'n fa servir |
 | --- | --- |
-| **0369** Implantació de sistemes operatius (1r) | L0 i L2, després de la seva A3; lab 1, casos A i B |
-| **0378** Seguretat i alta disponibilitat (1r) | L0, L1, L2 i L5, a l'A2. És el criteri 1j\*: còpies 3-2-1 amb restauració comprovada |
+| **0369** Implantació de sistemes operatius (1r) | Teoria T1. L0 i L2, després de la seva A3; lab 1, casos A i B |
+| **0378** Seguretat i alta disponibilitat (1r) | Teoria T1 a T4. L0, L1, L2 i L5, a l'A2. És el criteri 1j\*: còpies 3-2-1 amb restauració comprovada |
 | **0372** Gestió de bases de dades (1r) | L6 i lab 1, cas C, amb l'A9 |
 | **0377** Administració de SGBD (1r) | L6, i comparar amb l'arxivament del WAL |
 | **0374** Administració de sistemes operatius | L4 amb l'A7 (temporitzadors), L7 amb l'A3 (domini) |
 | **C037** Seguretat en sistemes, xarxes i serveis | L3, L5 i lab 2, com a bastionatge verificat |
-| **C038** Ciberseguretat i *hacking* ètic | Labs 2 i 3. El **lab 4** encaixa amb l'A8 (contingència i informe) |
-| **0379** Projecte intermodular | L1, L9 i les plantilles, com a part del lliurament |
+| **C038** Ciberseguretat i *hacking* ètic | Teoria T4 i T5. Labs 2 i 3. El **lab 4** encaixa amb l'A8 (contingència i informe) |
+| **0379** Projecte intermodular | Teoria T2 i T6. L1, L9 i les plantilles, com a part del lliurament |
 
-Les adreces no trepitgen les d'altres mòduls: `srv01` és el de 0369 (.11) i `copies01` és a la .50.
+Les adreces no trepitgen les d'altres mòduls: `srv01` és el de 0369 (.11) i `copies01` és a la .60 (la .50 és el `mon01` de Monitoratge segur).
 
 ## Amb els altres cursos
 

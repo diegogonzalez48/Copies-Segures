@@ -5,7 +5,7 @@ cd "$(dirname "$0")"
 VERSIO=0.15.0
 SHA256=822e3d7211077305ec358a8c6548ef46307ae53f71bc6a4a6da72ac53e35e007   # linux_amd64
 NOM=${NOM:-copies01.empresa.lab}
-IP=${IP:-10.10.10.50}
+IP=${IP:-10.10.10.60}
 [ "$(id -u)" -eq 0 ] || { echo "Cal sudo" >&2; exit 1; }
 
 command -v htpasswd >/dev/null || apt-get install -y -q apache2-utils

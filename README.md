@@ -7,6 +7,7 @@ ciberseguretat (material de suport per a 0369, 0372, 0374, 0377, 0378, C037, C03
 
 | Part | Contingut |
 | --- | --- |
+| [Teoria T1–T6](docs/teoria/index.md) | Què és, per a què serveix i què aporta, sense muntar res i per a dos nivells |
 | [L0–L1](docs/l00-que-es.md) | Què és una còpia i el pla: RPO, RTO i ordre |
 | [L2–L5](docs/l02-restic.md) | restic, servidor que només deixa afegir, vigilància i claus |
 | [L6–L9](docs/l06-bases.md) | Bases de dades, domini, màquines virtuals, núvol i normativa |
