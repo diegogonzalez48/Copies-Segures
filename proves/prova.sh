@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 [ "$(id -u)" -eq 0 ] || { echo "Cal sudo" >&2; exit 1; }
-[ "${CI:-}" = true ] || [ "${1:-}" = "--sí" ] || { echo "Només en una màquina d'un sol ús: prova.sh --sí" >&2; exit 1; }
+[ "${1:-}" = "--sí" ] || { echo "Només en una màquina d'un sol ús: prova.sh --sí" >&2; exit 1; }
 export DEBIAN_FRONTEND=noninteractive no_proxy="${no_proxy:-},copies01.empresa.lab" NO_PROXY="${NO_PROXY:-},copies01.empresa.lab"
 n=0
 be() { n=$((n + 1)); echo "BÉ  $*"; }
