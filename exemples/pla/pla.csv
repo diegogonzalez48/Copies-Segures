@@ -1,0 +1,7 @@
+sistema,depen,rpo_h,cada_h,restaurar_min,rto_h,copies,fora_linia,ultima_prova
+tallafocs,,168,24,20,1,3,si,2026-11-10
+domini,tallafocs,24,24,90,4,3,si,2026-10-02
+copies01,tallafocs,24,24,45,2,2,si,2026-11-10
+base-dades,domini;copies01,4,24,30,4,3,si,2026-11-24
+fitxers,domini;copies01,24,24,60,8,3,si,2026-11-24
+web,base-dades,24,24,20,5,3,no,

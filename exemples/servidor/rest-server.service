@@ -1,0 +1,32 @@
+[Unit]
+Description=Servidor de copies (restic rest-server, nomes afegir)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=copies
+Group=copies
+# --append-only: es pot afegir, no esborrar.  --private-repos: cada equip només veu el seu repositori.
+ExecStart=/usr/local/bin/rest-server --path /srv/copies --listen :8000 --append-only --private-repos \
+  --htpasswd-file /etc/copies-servidor/usuaris --tls --tls-min-ver 1.3 \
+  --tls-cert /etc/copies-servidor/tls.crt --tls-key /etc/copies-servidor/tls.key --log -
+Restart=on-failure
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=/srv/copies
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6
+RestrictNamespaces=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+CapabilityBoundingSet=
+SystemCallFilter=@system-service
+
+[Install]
+WantedBy=multi-user.target

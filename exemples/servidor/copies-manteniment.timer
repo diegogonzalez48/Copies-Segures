@@ -1,0 +1,9 @@
+[Unit]
+Description=Manteniment de les copies cada mati
+
+[Timer]
+OnCalendar=*-*-* 07:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

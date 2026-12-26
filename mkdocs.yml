@@ -1,0 +1,85 @@
+site_name: Còpies segures
+site_description: "Còpies que un intrús no pot esborrar, i com recuperar una empresa sencera contra rellotge. restic, PostgreSQL, Active Directory i Proxmox"
+site_author: Diego González
+site_url: https://diegogonzalez48.github.io/Copies-Segures/
+repo_url: https://github.com/diegogonzalez48/Copies-Segures
+repo_name: Copies-Segures
+edit_uri: edit/main/docs/
+docs_dir: docs
+theme:
+  name: material
+  language: ca
+  # Fonts del sistema: el navegador no contacta amb Google Fonts.
+  font: false
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Mode fosc
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clar
+nav:
+  - Inici: index.md
+  - "1 · Pensar-ho":
+      - "L0 · Què és una còpia": l00-que-es.md
+      - "L1 · El pla": l01-pla.md
+  - "2 · Construir-ho":
+      - "L2 · restic": l02-restic.md
+      - "L3 · Un servidor que no esborra": l03-servidor.md
+      - "L4 · Cada nit, i que avisi": l04-automatic.md
+      - "L5 · Les claus": l05-claus.md
+  - "3 · Cada cosa a la seva manera":
+      - "L6 · Bases de dades": l06-bases.md
+      - "L7 · El domini": l07-domini.md
+      - "L8 · Màquines virtuals": l08-proxmox.md
+      - "L9 · El que tothom oblida": l09-oblidat.md
+  - "4 · Laboratoris":
+      - "Lab 1 · La primera restauració": labs/lab1-restaura.md
+      - "Lab 2 · L'intrús": labs/lab2-intrus.md
+      - "Lab 3 · Les còpies heretades": labs/lab3-heretat.md
+      - "Lab 4 · Dilluns a les 8": labs/lab4-simulacre.md
+  - Annexos:
+      - "A · Full de referència": annexos/xuleta.md
+      - "B · Resolució de problemes": annexos/problemes.md
+      - "C · Plantilles": annexos/plantilles.md
+      - "D · Ús als mòduls": annexos/moduls.md
+  - Bibliografia oficial: bibliografia.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  # Inclou els fitxers de exemples/ dins les pàgines: el que es llegeix és el que s'ha executat.
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true

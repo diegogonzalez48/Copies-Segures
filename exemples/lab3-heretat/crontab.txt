@@ -1,0 +1,4 @@
+# crontab de root a srv01
+0 2 * * * /root/copia-vella.sh >/dev/null 2>&1
+# muntatge a /etc/fstab, sempre actiu:
+# //nas01/copies  /mnt/nas  cifs  username=administrador,password=Empresa2019,vers=3.0  0 0

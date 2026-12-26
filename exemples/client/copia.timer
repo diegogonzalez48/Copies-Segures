@@ -1,0 +1,11 @@
+[Unit]
+Description=Copia de seguretat cada nit
+
+[Timer]
+OnCalendar=*-*-* 02:00
+RandomizedDelaySec=30min
+# Si l'equip era apagat a les 2, la fa quan s'engega.
+Persistent=true
+
+[Install]
+WantedBy=timers.target

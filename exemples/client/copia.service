@@ -1,0 +1,13 @@
+[Unit]
+Description=Copia de seguretat cap a copies01
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/copia.sh
+Nice=10
+IOSchedulingClass=idle
+CacheDirectory=restic
+CacheDirectoryMode=0700
+PrivateTmp=yes

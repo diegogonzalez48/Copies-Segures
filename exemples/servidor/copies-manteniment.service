@@ -1,0 +1,15 @@
+[Unit]
+Description=Revisio i neteja de les copies
+
+[Service]
+Type=oneshot
+User=copies
+Group=copies
+ExecStart=/usr/local/sbin/manteniment.sh
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=/srv/copies
+ProtectHome=yes
+PrivateTmp=yes
+PrivateNetwork=yes

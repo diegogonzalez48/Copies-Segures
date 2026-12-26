@@ -1,0 +1,5 @@
+#!/bin/bash
+# restic amb la configuració d'aquest equip. Exemples: sudo copies snapshots · sudo copies ls latest
+set -euo pipefail
+set -a; . /etc/copies/client.env; set +a
+exec restic "$@"
