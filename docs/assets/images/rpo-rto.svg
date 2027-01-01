@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Dues preguntes que respon l&#x27;empresa</title>
+<desc id="d">L&#x27;RPO és el temps entre l&#x27;última còpia i el desastre: la feina perduda. L&#x27;RTO és el temps fins a tornar a funcionar. Amb una còpia cada nit, l&#x27;RPO és de fins a 24 hores.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker></defs>
+<rect x="1" y="1" width="798" height="398" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Dues preguntes que respon l&#x27;empresa</text>
+<polyline points="40,160 768,160" fill="none" stroke="#17313a" stroke-width="3" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<circle cx="110" cy="160" r="8" fill="#00695c"/>
+<text x="110" y="190" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">Última còpia</text>
+<text x="110" y="209" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">ahir, 23:00</text>
+<circle cx="420" cy="160" r="8" fill="#b3261e"/>
+<text x="420" y="190" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="700">Desastre</text>
+<text x="420" y="209" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">avui, 17:00</text>
+<circle cx="680" cy="160" r="8" fill="#0b57a4"/>
+<text x="680" y="190" font-size="15" fill="#0b57a4" text-anchor="middle" font-weight="700">Torna a anar</text>
+<text x="680" y="209" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">avui, 21:00</text>
+<rect x="110" y="84" width="307" height="54" rx="7" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.8"/>
+<text x="263" y="107" font-size="16" fill="#b3261e" text-anchor="middle" font-weight="700">RPO · 18 hores</text>
+<text x="263" y="127" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">feina perduda</text>
+<rect x="421" y="84" width="259" height="54" rx="7" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.8"/>
+<text x="550" y="107" font-size="16" fill="#0b57a4" text-anchor="middle" font-weight="700">RTO · 4 hores</text>
+<text x="550" y="127" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">temps aturats</text>
+<rect x="28" y="228" width="364" height="62" rx="8" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.5"/>
+<text x="44" y="253" font-size="15" fill="#b3261e" text-anchor="start" font-weight="700">Per baixar l&#x27;RPO</text>
+<text x="44" y="275" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">copiar més sovint</text>
+<rect x="408" y="228" width="364" height="62" rx="8" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.5"/>
+<text x="424" y="253" font-size="15" fill="#0b57a4" text-anchor="start" font-weight="700">Per baixar l&#x27;RTO</text>
+<text x="424" y="275" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">restaurar més de pressa, i haver-ho assajat</text>
+<rect x="28" y="306" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="330" font-size="13" fill="#17313a" text-anchor="start" font-weight="400">Una còpia cada nit vol dir perdre fins a 24 hores. Si només en pots perdre 4, no serveix, per bona que sigui.</text>
+<text x="44" y="352" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">L&#x27;RTO no es calcula: es mesura restaurant de debò, amb un cronòmetre.</text>
+</svg>

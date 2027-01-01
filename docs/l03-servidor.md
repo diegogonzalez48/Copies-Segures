@@ -5,14 +5,7 @@
 
 ## Qui té la clau de què
 
-```text
- srv01                                    copies01
- ┌───────────────┐   HTTPS, port 8000   ┌──────────────────────────────┐
- │ restic        ├─────────────────────►│ rest-server --append-only    │
- │ pot AFEGIR    │                      │ usuari «copies», sense shell │
- │ i LLEGIR      │                      │ neteja i vigila, a les 7     │
- └───────────────┘                      └──────────────────────────────┘
-```
+[![srv01 pot afegir i llegir còpies a copies01, però no esborrar-les](assets/images/nomes-afegir.svg){ width="800" loading=lazy }](assets/images/nomes-afegir.svg)
 
 `copies01` **no** té cap compte del domini, **no** comparteix cap contrasenya amb ningú i només obre els ports 8000 (des dels servidors) i 22 (des de l'equip d'administració).
 

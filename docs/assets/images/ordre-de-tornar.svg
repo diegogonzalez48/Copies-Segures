@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">L&#x27;ordre de tornar el posen les dependències</title>
+<desc id="d">Primer el tallafocs, després el servidor de còpies i el domini, després la base de dades i els fitxers, i al final el web.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker></defs>
+<rect x="1" y="1" width="798" height="378" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">L&#x27;ordre de tornar el posen les dependències</text>
+<rect x="25.0" y="121.0" width="150" height="58" rx="9" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.8"/>
+<text x="100" y="146.25" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="700">Tallafocs</text>
+<text x="100" y="165.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">la xarxa</text>
+<rect x="225.0" y="77.0" width="150" height="58" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.8"/>
+<text x="300" y="102.25" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">copies01</text>
+<text x="300" y="121.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">d&#x27;on es restaura</text>
+<rect x="225.0" y="169.0" width="150" height="58" rx="9" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.8"/>
+<text x="300" y="194.25" font-size="15" fill="#6a3d9a" text-anchor="middle" font-weight="700">Domini</text>
+<text x="300" y="213.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">qui és qui</text>
+<rect x="435.0" y="77.0" width="150" height="58" rx="9" fill="#fdeedd" stroke="#a34700" stroke-width="1.8"/>
+<text x="510" y="102.25" font-size="15" fill="#a34700" text-anchor="middle" font-weight="700">Base de dades</text>
+<text x="510" y="121.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">les dades</text>
+<rect x="435.0" y="169.0" width="150" height="58" rx="9" fill="#fdeedd" stroke="#a34700" stroke-width="1.8"/>
+<text x="510" y="194.25" font-size="15" fill="#a34700" text-anchor="middle" font-weight="700">Fitxers</text>
+<text x="510" y="213.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">calen permisos</text>
+<rect x="641.0" y="77.0" width="130" height="58" rx="9" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.8"/>
+<text x="706" y="102.25" font-size="15" fill="#0b57a4" text-anchor="middle" font-weight="700">Web</text>
+<text x="706" y="121.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">el que es veu</text>
+<polyline points="177,140 221,112" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="177,160 221,192" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="377,106 431,106" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="377,114 431,188" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="377,198 431,198" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="587,106 637,106" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<circle cx="100" cy="62" r="13" fill="#48606a"/>
+<text x="100" y="67" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="300" cy="62" r="13" fill="#48606a"/>
+<text x="300" y="67" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<circle cx="510" cy="62" r="13" fill="#48606a"/>
+<text x="510" y="67" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<circle cx="706" cy="62" r="13" fill="#48606a"/>
+<text x="706" y="67" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<rect x="28" y="244" width="744" height="46" rx="8" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.7"/>
+<text x="44" y="272" font-size="14" fill="#b3261e" text-anchor="start" font-weight="700">El cercle: per obrir les còpies cal un usuari del domini, i el domini és el que ha caigut.</text>
+<rect x="28" y="306" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="330" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">El web és el que tothom demana primer, i l&#x27;últim que es pot engegar.</text>
+<text x="44" y="352" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Els comptes de les còpies, fora del domini, i la contrasenya també en paper, en un lloc segur.</text>
+</svg>
