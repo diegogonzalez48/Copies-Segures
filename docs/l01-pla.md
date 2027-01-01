@@ -5,11 +5,7 @@
 
 ## Dues xifres
 
-```text
-   última còpia            desastre                      torna a funcionar
-        │◄──────  RPO  ──────►│◄──────────  RTO  ──────────►│
-        │     feina perduda   │        temps aturats        │
-```
+[![L'RPO és la feina perduda i l'RTO, el temps aturats](assets/images/rpo-rto.svg){ width="800" loading=lazy }](assets/images/rpo-rto.svg)
 
 | | Pregunta per al client | Què la millora |
 | --- | --- | --- |
@@ -22,10 +18,7 @@ Una còpia cada nit vol dir un RPO de **fins a 24 hores**. Si la botiga no pot p
 
 Un servei no arrenca si no hi és el que necessita. L'ordre surt de les **dependències**, no de la importància:
 
-```text
-tallafocs ──► copies01 ──┬──► base de dades ──► web
-         └──► domini  ───┴──► fitxers
-```
+[![Tallafocs, còpies i domini, dades i fitxers, i al final el web](assets/images/ordre-de-tornar.svg){ width="800" loading=lazy }](assets/images/ordre-de-tornar.svg)
 
 !!! warning "La trampa del cercle"
     Les còpies del domini són en un NAS. Per entrar al NAS cal un usuari del domini. El domini ha caigut. **Ja no pots obrir les còpies.** És un error real i freqüent: `copies01` ha de tenir els seus propis
